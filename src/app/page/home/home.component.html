@@ -1,1 +1,14 @@
 <app-navbar></app-navbar>
+<div class="home-container">
+  <section class="offers">
+    <h2>🔥 Exclusive Offers</h2>
+    <div class="offers-grid">
+      <div class="offer-card" *ngFor="let offer of offers">
+        <img [src]="offer.image" alt="{{ offer.title }}" />
+        <h3>{{ offer.title }}</h3>
+        <p>{{ offer.description }}</p>
+        <button>Shop Now</button>
+      </div>
+    </div>
+  </section>
+</div>
